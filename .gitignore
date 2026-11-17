@@ -1,0 +1,30 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and machine-specific state
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+.codex-run/
+.tmp/
+.tools/
+.vscode/
+
+# Backups, editor/Office locks, and local report copies
+backup/
+~$*
+*.tmp
+*.log
+reports/* - 복사본.md
+Thumbs.db
+.DS_Store
+
+# Keep artifacts/, data/, and the original reports: the deployed app needs them.

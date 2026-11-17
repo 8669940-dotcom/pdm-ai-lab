@@ -1,0 +1,40 @@
+{
+  "method": "Streamlit 1.67.0 agent API on a temporary localhost server",
+  "data_period": "2026-01",
+  "baseline": {"status": "ready", "equipment": 77, "risk_threshold": 0.16, "capacity": 20, "risk_high": 41, "selected": 20},
+  "threshold_change": {"status": "ready", "risk_threshold": 0.95, "capacity": 20, "risk_high": 0, "selected": 20, "ranking_unchanged": true, "selection_unchanged": true},
+  "capacity_change": {"status": "ready", "risk_threshold": 0.95, "capacity": 15, "risk_high": 0, "selected": 15, "ranking_unchanged": true},
+  "unit_totals_match": true,
+  "uncaught_exceptions": 0,
+  "new_server_warnings": 0,
+  "browser_visual_check": false,
+  "presentation_upgrade": {
+    "verified_date_kst": "2026-11-17",
+    "automatic_test_script": "python scripts/test_app.py",
+    "automatic_tests": 7,
+    "sort_fields": ["장비", "유형", "부대", "최근 정비일", "정비 구분", "확률"],
+    "sort_directions_tested": ["오름차순", "내림차순"],
+    "summary_groups_tested": ["부대", "유형", "정비 구분"],
+    "detail_scopes_tested": ["all", "selected", "high"],
+    "detail_state_and_back_button_tested": true,
+    "empty_detail_tested": true,
+    "real_server_checks": {
+      "status": "ready",
+      "equipment_sort_ascending_first_ids": ["EQ-0005", "EQ-0006", "EQ-0008", "EQ-0009"],
+      "sort_preserved_selected_equipment": true,
+      "threshold_0_95_selected": 20,
+      "threshold_0_95_risk_high": 0,
+      "capacity_15_selected": 15,
+      "restored_baseline": {"equipment": 77, "selected": 20, "risk_high": 41},
+      "model_comparison_rows": 4,
+      "global_shap_rows": 16,
+      "threshold_scenarios": 2,
+      "new_server_warnings": 0,
+      "uncaught_exceptions": 0
+    },
+    "summary_cell_click_in_browser_verified": false,
+    "browser_input_errors": ["failed to activate captured window", "coordinate input geometry is unavailable"],
+    "agent_api_summary_click_support": "action_unsupported",
+    "limitation": "자동 테스트의 상세 상태·뒤로가기 검증은 실제 브라우저 셀 클릭 종단 검증을 대신하지 않는다. 발표 전 수동 리허설이 필요하다."
+  }
+}

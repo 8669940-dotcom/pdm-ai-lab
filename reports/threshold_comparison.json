@@ -1,0 +1,24 @@
+{
+  "validation_period": "2024-07-01 ~ 2024-12-31",
+  "prediction_before_comparison": "놓친 재고장 비용이 커지면 임계값이 낮아지거나 같을 것으로 예상한다.",
+  "capacity_per_month": 20,
+  "unit": "정비 기록",
+  "scenarios": [
+    {
+      "cost_miss_manwon": 300,
+      "cost_check_manwon": 60,
+      "threshold": 0.16,
+      "missed_failures": 24,
+      "recheck_records": 254,
+      "total_cost_manwon": 22440
+    },
+    {
+      "cost_miss_manwon": 600,
+      "cost_check_manwon": 60,
+      "threshold": 0.13,
+      "missed_failures": 16,
+      "recheck_records": 312,
+      "total_cost_manwon": 28320
+    }
+  ]
+}

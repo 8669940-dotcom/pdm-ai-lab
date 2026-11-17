@@ -1,0 +1,777 @@
+{
+ "period": "2026-01",
+ "threshold": 0.16,
+ "top": 20,
+ "rows": [
+  {
+   "equipment_id": "EQ-0164",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-11",
+   "maintenance_type": "예방정비",
+   "prob": 0.814,
+   "reasons": "최근 90일 고장 수(7), 정비 성공 여부(0), 경과연수(17.7)",
+   "rank": 1,
+   "maintenance_date": "2026-01-04"
+  },
+  {
+   "equipment_id": "EQ-0051",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-07",
+   "maintenance_type": "긴급정비",
+   "prob": 0.805,
+   "reasons": "최근 90일 고장 수(6), 경과연수(20.7), 직전 정비 뒤 경과일(7)",
+   "rank": 2,
+   "maintenance_date": "2026-01-27"
+  },
+  {
+   "equipment_id": "EQ-0008",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-20",
+   "maintenance_type": "사후정비",
+   "prob": 0.7897,
+   "reasons": "최근 90일 고장 수(8), 경과연수(18.2), 직전 정비 뒤 경과일(6)",
+   "rank": 3,
+   "maintenance_date": "2026-01-22"
+  },
+  {
+   "equipment_id": "EQ-0060",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-03",
+   "maintenance_type": "긴급정비",
+   "prob": 0.7728,
+   "reasons": "최근 90일 고장 수(7), 정비 성공 여부(0), 정비 비용(655)",
+   "rank": 4,
+   "maintenance_date": "2026-01-04"
+  },
+  {
+   "equipment_id": "EQ-0013",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-02",
+   "maintenance_type": "긴급정비",
+   "prob": 0.7687,
+   "reasons": "최근 90일 고장 수(8), 경과연수(15.9), 직전 정비 뒤 경과일(4)",
+   "rank": 5,
+   "maintenance_date": "2026-01-05"
+  },
+  {
+   "equipment_id": "EQ-0025",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-11",
+   "maintenance_type": "사후정비",
+   "prob": 0.7536,
+   "reasons": "최근 90일 고장 수(8), 경과연수(21.4), 직전 정비 뒤 경과일(3)",
+   "rank": 6,
+   "maintenance_date": "2026-01-31"
+  },
+  {
+   "equipment_id": "EQ-0088",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-10",
+   "maintenance_type": "사후정비",
+   "prob": 0.7185,
+   "reasons": "최근 90일 고장 수(3), 정비 성공 여부(0), 경과연수(18.3)",
+   "rank": 7,
+   "maintenance_date": "2026-01-30"
+  },
+  {
+   "equipment_id": "EQ-0152",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-08",
+   "maintenance_type": "사후정비",
+   "prob": 0.7081,
+   "reasons": "최근 90일 고장 수(6), 경과연수(15.7), 직전 고장 뒤 경과일(0)",
+   "rank": 8,
+   "maintenance_date": "2026-01-26"
+  },
+  {
+   "equipment_id": "EQ-0110",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-15",
+   "maintenance_type": "사후정비",
+   "prob": 0.6544,
+   "reasons": "최근 90일 고장 수(5), 예방정비 뒤 가동시간(500.3), 직전 고장 뒤 경과일(0)",
+   "rank": 9,
+   "maintenance_date": "2026-01-31"
+  },
+  {
+   "equipment_id": "EQ-0072",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-13",
+   "maintenance_type": "긴급정비",
+   "prob": 0.6198,
+   "reasons": "최근 90일 고장 수(4), 경과연수(21), 가동중단 시간(15.2)",
+   "rank": 10,
+   "maintenance_date": "2026-01-28"
+  },
+  {
+   "equipment_id": "EQ-0081",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-10",
+   "maintenance_type": "사후정비",
+   "prob": 0.5213,
+   "reasons": "최근 90일 고장 수(4), 경과연수(17.7), 예방정비 뒤 가동시간(413.3)",
+   "rank": 11,
+   "maintenance_date": "2026-01-09"
+  },
+  {
+   "equipment_id": "EQ-0109",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-12",
+   "maintenance_type": "사후정비",
+   "prob": 0.5058,
+   "reasons": "최근 90일 고장 수(4), 예방정비 뒤 가동시간(457.2), 정비 비용(806)",
+   "rank": 12,
+   "maintenance_date": "2026-01-05"
+  },
+  {
+   "equipment_id": "EQ-0074",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-01",
+   "maintenance_type": "예방정비",
+   "prob": 0.4998,
+   "reasons": "최근 90일 고장 수(4), 경과연수(17), 직전 고장 뒤 경과일(1)",
+   "rank": 13,
+   "maintenance_date": "2026-01-03"
+  },
+  {
+   "equipment_id": "EQ-0191",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-01",
+   "maintenance_type": "예방정비",
+   "prob": 0.4956,
+   "reasons": "최근 90일 고장 수(3), 경과연수(18.3), 직전 고장 뒤 경과일(7)",
+   "rank": 14,
+   "maintenance_date": "2026-01-25"
+  },
+  {
+   "equipment_id": "EQ-0086",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-19",
+   "maintenance_type": "사후정비",
+   "prob": 0.461,
+   "reasons": "최근 90일 고장 수(3), 경과연수(18.7), 직전 정비 뒤 경과일(12)",
+   "rank": 15,
+   "maintenance_date": "2026-01-29"
+  },
+  {
+   "equipment_id": "EQ-0193",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-14",
+   "maintenance_type": "긴급정비",
+   "prob": 0.4607,
+   "reasons": "최근 90일 고장 수(4), 경과연수(19.3), 직전 고장 뒤 경과일(0)",
+   "rank": 16,
+   "maintenance_date": "2026-01-20"
+  },
+  {
+   "equipment_id": "EQ-0156",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-03",
+   "maintenance_type": "사후정비",
+   "prob": 0.4601,
+   "reasons": "최근 90일 고장 수(3), 경과연수(17.9), 예방정비 뒤 가동시간(403.7)",
+   "rank": 17,
+   "maintenance_date": "2026-01-29"
+  },
+  {
+   "equipment_id": "EQ-0187",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-07",
+   "maintenance_type": "긴급정비",
+   "prob": 0.4349,
+   "reasons": "정비 성공 여부(0), 직전 고장 뒤 경과일(0), 정비 비용(632)",
+   "rank": 18,
+   "maintenance_date": "2026-01-16"
+  },
+  {
+   "equipment_id": "EQ-0096",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-05",
+   "maintenance_type": "사후정비",
+   "prob": 0.433,
+   "reasons": "최근 90일 고장 수(3), 직전 고장 뒤 경과일(0), 직전 정비 뒤 경과일(4)",
+   "rank": 19,
+   "maintenance_date": "2026-01-24"
+  },
+  {
+   "equipment_id": "EQ-0161",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-15",
+   "maintenance_type": "예방정비",
+   "prob": 0.4029,
+   "reasons": "최근 90일 고장 수(3), 직전 고장 뒤 경과일(7), 직전 정비 뒤 경과일(7)",
+   "rank": 20,
+   "maintenance_date": "2026-01-31"
+  },
+  {
+   "equipment_id": "EQ-0085",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-07",
+   "maintenance_type": "예방정비",
+   "prob": 0.3911,
+   "reasons": "최근 90일 고장 수(3), 경과연수(17.4), 직전 정비 뒤 경과일(4)",
+   "rank": 21,
+   "maintenance_date": "2026-01-27"
+  },
+  {
+   "equipment_id": "EQ-0077",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-10",
+   "maintenance_type": "사후정비",
+   "prob": 0.3647,
+   "reasons": "최근 90일 고장 수(3), 가동중단 시간(14.8), 직전 고장 뒤 경과일(0)",
+   "rank": 22,
+   "maintenance_date": "2026-01-28"
+  },
+  {
+   "equipment_id": "EQ-0122",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-12",
+   "maintenance_type": "사후정비",
+   "prob": 0.3219,
+   "reasons": "최근 90일 고장 수(3), 경과연수(17.1), 직전 고장 뒤 경과일(0)",
+   "rank": 23,
+   "maintenance_date": "2026-01-24"
+  },
+  {
+   "equipment_id": "EQ-0023",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-01",
+   "maintenance_type": "사후정비",
+   "prob": 0.32,
+   "reasons": "경과연수(20.8), 직전 고장 뒤 경과일(0), 예방정비 뒤 가동시간(229)",
+   "rank": 24,
+   "maintenance_date": "2026-01-02"
+  },
+  {
+   "equipment_id": "EQ-0091",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-18",
+   "maintenance_type": "사후정비",
+   "prob": 0.3186,
+   "reasons": "정비 성공 여부(0), 경과연수(18.8), 직전 고장 뒤 경과일(0)",
+   "rank": 25,
+   "maintenance_date": "2026-01-18"
+  },
+  {
+   "equipment_id": "EQ-0113",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-01",
+   "maintenance_type": "사후정비",
+   "prob": 0.276,
+   "reasons": "경과연수(21.3), 직전 고장 뒤 경과일(0), 가동중단 시간(40.6)",
+   "rank": 26,
+   "maintenance_date": "2026-01-13"
+  },
+  {
+   "equipment_id": "EQ-0197",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-12",
+   "maintenance_type": "사후정비",
+   "prob": 0.2659,
+   "reasons": "최근 90일 고장 수(3), 직전 고장 뒤 경과일(0), 경과연수(14)",
+   "rank": 27,
+   "maintenance_date": "2026-01-02"
+  },
+  {
+   "equipment_id": "EQ-0030",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-18",
+   "maintenance_type": "긴급정비",
+   "prob": 0.2352,
+   "reasons": "최근 90일 고장 수(3), 직전 고장 뒤 경과일(0), 예방정비 뒤 가동시간(272.7)",
+   "rank": 28,
+   "maintenance_date": "2026-01-11"
+  },
+  {
+   "equipment_id": "EQ-0063",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-07",
+   "maintenance_type": "사후정비",
+   "prob": 0.2131,
+   "reasons": "정비 성공 여부(0), 직전 고장 뒤 경과일(0), 예방정비 뒤 가동시간(563.8)",
+   "rank": 29,
+   "maintenance_date": "2026-01-16"
+  },
+  {
+   "equipment_id": "EQ-0094",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-16",
+   "maintenance_type": "예방정비",
+   "prob": 0.2075,
+   "reasons": "경과연수(19.8), 직전 고장 뒤 경과일(2), 직전 정비 뒤 경과일(2)",
+   "rank": 30,
+   "maintenance_date": "2026-01-20"
+  },
+  {
+   "equipment_id": "EQ-0111",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-02",
+   "maintenance_type": "예방정비",
+   "prob": 0.2063,
+   "reasons": "직전 고장 뒤 경과일(28), 경과연수(14.4), 누적 가동시간(43,706.6)",
+   "rank": 31,
+   "maintenance_date": "2026-01-25"
+  },
+  {
+   "equipment_id": "EQ-0132",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-18",
+   "maintenance_type": "예방정비",
+   "prob": 0.2053,
+   "reasons": "경과연수(21.5), 직전 정비 뒤 경과일(81), 정비 비용(159)",
+   "rank": 32,
+   "maintenance_date": "2026-01-23"
+  },
+  {
+   "equipment_id": "EQ-0137",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-13",
+   "maintenance_type": "사후정비",
+   "prob": 0.2027,
+   "reasons": "직전 고장 뒤 경과일(0), 직전 정비 뒤 경과일(15), 가동중단 시간(19.1)",
+   "rank": 33,
+   "maintenance_date": "2026-01-08"
+  },
+  {
+   "equipment_id": "EQ-0069",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-09",
+   "maintenance_type": "사후정비",
+   "prob": 0.2008,
+   "reasons": "예방정비 뒤 가동시간(361.6), 직전 고장 뒤 경과일(0), 가동중단 시간(27.3)",
+   "rank": 34,
+   "maintenance_date": "2026-01-08"
+  },
+  {
+   "equipment_id": "EQ-0095",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-13",
+   "maintenance_type": "예방정비",
+   "prob": 0.1928,
+   "reasons": "경과연수(18.7), 가동중단 시간(15.2), 직전 정비 뒤 경과일(86)",
+   "rank": 35,
+   "maintenance_date": "2026-01-26"
+  },
+  {
+   "equipment_id": "EQ-0133",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-17",
+   "maintenance_type": "긴급정비",
+   "prob": 0.1852,
+   "reasons": "직전 고장 뒤 경과일(0), 정비 비용(613), 예방정비 뒤 가동시간(729.9)",
+   "rank": 36,
+   "maintenance_date": "2026-01-13"
+  },
+  {
+   "equipment_id": "EQ-0021",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-06",
+   "maintenance_type": "사후정비",
+   "prob": 0.1781,
+   "reasons": "직전 고장 뒤 경과일(0), 정비 비용(134), 가동중단 시간(45.7)",
+   "rank": 37,
+   "maintenance_date": "2026-01-22"
+  },
+  {
+   "equipment_id": "EQ-0048",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-17",
+   "maintenance_type": "사후정비",
+   "prob": 0.1762,
+   "reasons": "직전 고장 뒤 경과일(0), 가동중단 시간(38.9), 예방정비 뒤 가동시간(169.6)",
+   "rank": 38,
+   "maintenance_date": "2026-01-22"
+  },
+  {
+   "equipment_id": "EQ-0170",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-02",
+   "maintenance_type": "예방정비",
+   "prob": 0.1734,
+   "reasons": "직전 고장 뒤 경과일(13), 직전 정비 뒤 경과일(13), 누적 가동시간(27,084.2)",
+   "rank": 39,
+   "maintenance_date": "2026-01-12"
+  },
+  {
+   "equipment_id": "EQ-0043",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-18",
+   "maintenance_type": "사후정비",
+   "prob": 0.1714,
+   "reasons": "직전 고장 뒤 경과일(0), 직전 정비 뒤 경과일(22), 경과연수(13.5)",
+   "rank": 40,
+   "maintenance_date": "2026-01-16"
+  },
+  {
+   "equipment_id": "EQ-0130",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-08",
+   "maintenance_type": "예방정비",
+   "prob": 0.1691,
+   "reasons": "직전 고장 뒤 경과일(9), 직전 정비 뒤 경과일(9), 누적 가동시간(32,795)",
+   "rank": 41,
+   "maintenance_date": "2026-01-06"
+  },
+  {
+   "equipment_id": "EQ-0182",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-01",
+   "maintenance_type": "예방정비",
+   "prob": 0.1562,
+   "reasons": "경과연수(19.1), 누적 가동시간(41,484.8), 장비 유형(발전기)",
+   "rank": 42,
+   "maintenance_date": "2026-01-25"
+  },
+  {
+   "equipment_id": "EQ-0037",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-20",
+   "maintenance_type": "사후정비",
+   "prob": 0.1403,
+   "reasons": "직전 고장 뒤 경과일(0), 누적 가동시간(40,144.3), 정비 비용(83)",
+   "rank": 43,
+   "maintenance_date": "2026-01-05"
+  },
+  {
+   "equipment_id": "EQ-0097",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-04",
+   "maintenance_type": "예방정비",
+   "prob": 0.1351,
+   "reasons": "직전 고장 뒤 경과일(12), 직전 정비 뒤 경과일(12), 누적 가동시간(24,103.8)",
+   "rank": 44,
+   "maintenance_date": "2026-01-10"
+  },
+  {
+   "equipment_id": "EQ-0136",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-14",
+   "maintenance_type": "예방정비",
+   "prob": 0.1327,
+   "reasons": "직전 고장 뒤 경과일(3), 직전 정비 뒤 경과일(3), 누적 가동시간(38,364.2)",
+   "rank": 45,
+   "maintenance_date": "2026-01-04"
+  },
+  {
+   "equipment_id": "EQ-0171",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-08",
+   "maintenance_type": "예방정비",
+   "prob": 0.1272,
+   "reasons": "최근 90일 고장 수(2), 수리 시간(1.6)",
+   "rank": 46,
+   "maintenance_date": "2026-01-30"
+  },
+  {
+   "equipment_id": "EQ-0100",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-06",
+   "maintenance_type": "예방정비",
+   "prob": 0.1264,
+   "reasons": "직전 고장 뒤 경과일(22), 직전 정비 뒤 경과일(22), 누적 가동시간(43,787.5)",
+   "rank": 47,
+   "maintenance_date": "2026-01-15"
+  },
+  {
+   "equipment_id": "EQ-0035",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-14",
+   "maintenance_type": "예방정비",
+   "prob": 0.1231,
+   "reasons": "누적 가동시간(31,540.7), 정비 비용(72), 경과연수(13.7)",
+   "rank": 48,
+   "maintenance_date": "2026-01-07"
+  },
+  {
+   "equipment_id": "EQ-0102",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-14",
+   "maintenance_type": "예방정비",
+   "prob": 0.1224,
+   "reasons": "경과연수(17.9), 누적 가동시간(31,759.4), 수리 시간(0.9)",
+   "rank": 49,
+   "maintenance_date": "2026-01-27"
+  },
+  {
+   "equipment_id": "EQ-0190",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-03",
+   "maintenance_type": "예방정비",
+   "prob": 0.1216,
+   "reasons": "경과연수(15.5), 누적 가동시간(26,606.4), 정비 비용(117)",
+   "rank": 50,
+   "maintenance_date": "2026-01-03"
+  },
+  {
+   "equipment_id": "EQ-0121",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-18",
+   "maintenance_type": "예방정비",
+   "prob": 0.1208,
+   "reasons": "누적 가동시간(32,461.3), 정비 비용(142), 장비 유형(발전기)",
+   "rank": 51,
+   "maintenance_date": "2026-01-27"
+  },
+  {
+   "equipment_id": "EQ-0006",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-05",
+   "maintenance_type": "예방정비",
+   "prob": 0.1203,
+   "reasons": "누적 가동시간(38,085.7), 정비 비용(78), 장비 유형(발전기)",
+   "rank": 52,
+   "maintenance_date": "2026-01-06"
+  },
+  {
+   "equipment_id": "EQ-0195",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-05",
+   "maintenance_type": "예방정비",
+   "prob": 0.1183,
+   "reasons": "정비 비용(96), 장비 유형(발전기), 직전 정비 뒤 경과일(83)",
+   "rank": 53,
+   "maintenance_date": "2026-01-21"
+  },
+  {
+   "equipment_id": "EQ-0092",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-05",
+   "maintenance_type": "예방정비",
+   "prob": 0.1107,
+   "reasons": "직전 고장 뒤 경과일(19), 직전 정비 뒤 경과일(19), 수리 시간(1.4)",
+   "rank": 54,
+   "maintenance_date": "2026-01-05"
+  },
+  {
+   "equipment_id": "EQ-0067",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-08",
+   "maintenance_type": "예방정비",
+   "prob": 0.1073,
+   "reasons": "누적 가동시간(26,305.5), 경과연수(13.9), 수리 시간(0.7)",
+   "rank": 55,
+   "maintenance_date": "2026-01-09"
+  },
+  {
+   "equipment_id": "EQ-0009",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-12",
+   "maintenance_type": "예방정비",
+   "prob": 0.102,
+   "reasons": "누적 가동시간(26,149.3), 장비 유형(발전기), 직전 정비 뒤 경과일(85)",
+   "rank": 56,
+   "maintenance_date": "2026-01-23"
+  },
+  {
+   "equipment_id": "EQ-0166",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-19",
+   "maintenance_type": "예방정비",
+   "prob": 0.0921,
+   "reasons": "정비 성공 여부(0), 직전 정비 뒤 경과일(79), 수리 시간(0.8)",
+   "rank": 57,
+   "maintenance_date": "2026-01-19"
+  },
+  {
+   "equipment_id": "EQ-0159",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-19",
+   "maintenance_type": "예방정비",
+   "prob": 0.0908,
+   "reasons": "수리 시간(3.7), 직전 정비 뒤 경과일(68), 가동중단 시간(7.9)",
+   "rank": 58,
+   "maintenance_date": "2026-01-07"
+  },
+  {
+   "equipment_id": "EQ-0044",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-12",
+   "maintenance_type": "예방정비",
+   "prob": 0.0867,
+   "reasons": "누적 가동시간(42,449.4), 장비 유형(발전기), 직전 정비 뒤 경과일(72)",
+   "rank": 59,
+   "maintenance_date": "2026-01-26"
+  },
+  {
+   "equipment_id": "EQ-0010",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-09",
+   "maintenance_type": "예방정비",
+   "prob": 0.0859,
+   "reasons": "직전 정비 뒤 경과일(81), 가동중단 시간(8.9), 수리 시간(3.4)",
+   "rank": 60,
+   "maintenance_date": "2026-01-02"
+  },
+  {
+   "equipment_id": "EQ-0154",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-20",
+   "maintenance_type": "예방정비",
+   "prob": 0.085,
+   "reasons": "수리 시간(2.8), 직전 고장 뒤 경과일(46), 직전 정비 뒤 경과일(46)",
+   "rank": 61,
+   "maintenance_date": "2026-01-19"
+  },
+  {
+   "equipment_id": "EQ-0150",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-04",
+   "maintenance_type": "예방정비",
+   "prob": 0.0823,
+   "reasons": "경과연수(20.3), 누적 가동시간(28,760)",
+   "rank": 62,
+   "maintenance_date": "2026-01-13"
+  },
+  {
+   "equipment_id": "EQ-0180",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-06",
+   "maintenance_type": "예방정비",
+   "prob": 0.0779,
+   "reasons": "수리 시간(4.3), 정비 비용(75), 가동중단 시간(8.1)",
+   "rank": 63,
+   "maintenance_date": "2026-01-24"
+  },
+  {
+   "equipment_id": "EQ-0056",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-17",
+   "maintenance_type": "예방정비",
+   "prob": 0.0772,
+   "reasons": "정비 비용(162), 장비 유형(발전기), 직전 정비 뒤 경과일(74)",
+   "rank": 64,
+   "maintenance_date": "2026-01-22"
+  },
+  {
+   "equipment_id": "EQ-0064",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-03",
+   "maintenance_type": "예방정비",
+   "prob": 0.0759,
+   "reasons": "직전 정비 뒤 경과일(63), 수리 시간(1.7)",
+   "rank": 65,
+   "maintenance_date": "2026-01-07"
+  },
+  {
+   "equipment_id": "EQ-0033",
+   "equipment_type": "발전기",
+   "unit_code": "UNIT-03",
+   "maintenance_type": "예방정비",
+   "prob": 0.0745,
+   "reasons": "누적 가동시간(36,403.4), 장비 유형(발전기), 직전 정비 뒤 경과일(71)",
+   "rank": 66,
+   "maintenance_date": "2026-01-06"
+  },
+  {
+   "equipment_id": "EQ-0087",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-02",
+   "maintenance_type": "예방정비",
+   "prob": 0.068,
+   "reasons": "누적 가동시간(39,562.7), 수리 시간(1.4)",
+   "rank": 67,
+   "maintenance_date": "2026-01-11"
+  },
+  {
+   "equipment_id": "EQ-0117",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-20",
+   "maintenance_type": "예방정비",
+   "prob": 0.068,
+   "reasons": "수리 시간(1.3)",
+   "rank": 68,
+   "maintenance_date": "2026-01-29"
+  },
+  {
+   "equipment_id": "EQ-0083",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-08",
+   "maintenance_type": "예방정비",
+   "prob": 0.0667,
+   "reasons": "누적 가동시간(40,735.8), 수리 시간(0.9), 교체 부품 수(1)",
+   "rank": 69,
+   "maintenance_date": "2026-01-15"
+  },
+  {
+   "equipment_id": "EQ-0108",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-13",
+   "maintenance_type": "예방정비",
+   "prob": 0.065,
+   "reasons": "수리 시간(2.6), 교체 부품 수(2)",
+   "rank": 70,
+   "maintenance_date": "2026-01-17"
+  },
+  {
+   "equipment_id": "EQ-0012",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-10",
+   "maintenance_type": "예방정비",
+   "prob": 0.0645,
+   "reasons": "경과연수(16.6), 수리 시간(0.3), 교체 부품 수(1)",
+   "rank": 71,
+   "maintenance_date": "2026-01-08"
+  },
+  {
+   "equipment_id": "EQ-0005",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-11",
+   "maintenance_type": "예방정비",
+   "prob": 0.0571,
+   "reasons": "누적 가동시간(41,006.6)",
+   "rank": 72,
+   "maintenance_date": "2026-01-16"
+  },
+  {
+   "equipment_id": "EQ-0084",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-20",
+   "maintenance_type": "예방정비",
+   "prob": 0.0557,
+   "reasons": "교체 부품 수(1)",
+   "rank": 73,
+   "maintenance_date": "2026-01-12"
+  },
+  {
+   "equipment_id": "EQ-0198",
+   "equipment_type": "차량",
+   "unit_code": "UNIT-04",
+   "maintenance_type": "예방정비",
+   "prob": 0.0521,
+   "reasons": "정비 비용(100), 교체 부품 수(2), 수리 시간(1.5)",
+   "rank": 74,
+   "maintenance_date": "2026-01-28"
+  },
+  {
+   "equipment_id": "EQ-0046",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-17",
+   "maintenance_type": "예방정비",
+   "prob": 0.0505,
+   "reasons": "누적 가동시간(22,761.4), 교체 부품 수(1), 수리 시간(1.6)",
+   "rank": 75,
+   "maintenance_date": "2026-01-10"
+  },
+  {
+   "equipment_id": "EQ-0054",
+   "equipment_type": "통신장비",
+   "unit_code": "UNIT-07",
+   "maintenance_type": "예방정비",
+   "prob": 0.0492,
+   "reasons": "수리 시간(2.5), 교체 부품 수(1)",
+   "rank": 76,
+   "maintenance_date": "2026-01-25"
+  },
+  {
+   "equipment_id": "EQ-0175",
+   "equipment_type": "화기",
+   "unit_code": "UNIT-16",
+   "maintenance_type": "예방정비",
+   "prob": 0.0404,
+   "reasons": "수리 시간(2.9)",
+   "rank": 77,
+   "maintenance_date": "2026-01-28"
+  }
+ ]
+}

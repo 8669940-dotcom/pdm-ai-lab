@@ -1,0 +1,1396 @@
+{
+  "provenance": {
+    "generated_at_kst": "2026-11-17T10:45:34.808009+09:00",
+    "command": "python scripts/analyze_results.py",
+    "script_sha256": "2ce3271b9a1edb384bf3c9213dbece9611e3e537eaab4ab457bcb51bbc204638",
+    "protected_files_sha256": {
+      "data/D2_pdm_history.csv": "3c06794efe70b1267d7f4afeac9684cb865b0df991d71d1c0a5b91b57b93d50b",
+      "data/D2_pdm_this_month.csv": "c37133a48f80896dd5127f01fde46d087b6758bf956585db46d866737c945c0b",
+      "artifacts/pdm_model.joblib": "5a6b05419c91d7397fc5f9361009b45d848fe5fbe92ba876eaf0dd89601de1da",
+      "artifacts/model_card.json": "4c083485c31f80109b2482e91e6bc859014e4bac7da5a56526041f604dcd30f0",
+      "artifacts/backtest_2025.csv": "4510c550983d6cefedcfa74c6ae788b8803aaa5bfed89e31f635f215dba35a56"
+    },
+    "protected_files_unchanged": true,
+    "python": "3.12.10",
+    "versions": {
+      "pandas": "3.1.1",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "streamlit": "1.67.0"
+    },
+    "data_period": "2026-01",
+    "data_status": "교육용 가상 데이터"
+  },
+  "data_quality": {
+    "history": {
+      "source": "data/D2_pdm_history.csv",
+      "records": 3697,
+      "equipment_count": 200,
+      "date_min": "2023-01-01",
+      "date_max": "2025-12-31",
+      "full_duplicate_rows": 0,
+      "equipment_date_duplicate_rows": 0,
+      "repeated_equipment_rows": 3497,
+      "repeated_equipment_count": 200,
+      "equipment_month_duplicate_rows": 703,
+      "equipment_month_duplicate_groups": 525,
+      "missing_by_column": {
+        "equipment_id": 0,
+        "equipment_type": 0,
+        "unit_code": 0,
+        "equipment_age_years": 0,
+        "maintenance_date": 0,
+        "maintenance_type": 0,
+        "fault_code": 2231,
+        "fault_category": 2231,
+        "severity": 0,
+        "downtime_hours": 0,
+        "repair_duration_hours": 0,
+        "parts_replaced_count": 0,
+        "maintenance_cost": 0,
+        "maintenance_success": 0,
+        "cumulative_operating_hours": 0,
+        "days_since_last_maintenance": 200,
+        "availability_rate": 0,
+        "failure_within_30days": 0
+      },
+      "raw_blank_by_column": {
+        "equipment_id": 0,
+        "equipment_type": 0,
+        "unit_code": 0,
+        "equipment_age_years": 0,
+        "maintenance_date": 0,
+        "maintenance_type": 0,
+        "fault_code": 2231,
+        "fault_category": 2231,
+        "severity": 0,
+        "downtime_hours": 0,
+        "repair_duration_hours": 0,
+        "parts_replaced_count": 0,
+        "maintenance_cost": 0,
+        "maintenance_success": 0,
+        "cumulative_operating_hours": 0,
+        "days_since_last_maintenance": 200,
+        "availability_rate": 0,
+        "failure_within_30days": 0
+      },
+      "literal_na_by_column": {
+        "equipment_id": 0,
+        "equipment_type": 0,
+        "unit_code": 0,
+        "equipment_age_years": 0,
+        "maintenance_date": 0,
+        "maintenance_type": 0,
+        "fault_code": 0,
+        "fault_category": 0,
+        "severity": 0,
+        "downtime_hours": 0,
+        "repair_duration_hours": 0,
+        "parts_replaced_count": 0,
+        "maintenance_cost": 0,
+        "maintenance_success": 0,
+        "cumulative_operating_hours": 0,
+        "days_since_last_maintenance": 0,
+        "availability_rate": 0,
+        "failure_within_30days": 0
+      }
+    },
+    "month": {
+      "source": "data/D2_pdm_this_month.csv",
+      "records": 102,
+      "equipment_count": 77,
+      "date_min": "2026-01-01",
+      "date_max": "2026-01-31",
+      "full_duplicate_rows": 0,
+      "equipment_date_duplicate_rows": 0,
+      "repeated_equipment_rows": 25,
+      "repeated_equipment_count": 17,
+      "equipment_month_duplicate_rows": 25,
+      "equipment_month_duplicate_groups": 17,
+      "missing_by_column": {
+        "equipment_id": 0,
+        "equipment_type": 0,
+        "unit_code": 0,
+        "equipment_age_years": 0,
+        "maintenance_date": 0,
+        "maintenance_type": 0,
+        "fault_code": 48,
+        "fault_category": 48,
+        "severity": 0,
+        "downtime_hours": 0,
+        "repair_duration_hours": 0,
+        "parts_replaced_count": 0,
+        "maintenance_cost": 0,
+        "maintenance_success": 0,
+        "cumulative_operating_hours": 0,
+        "days_since_last_maintenance": 0
+      },
+      "raw_blank_by_column": {
+        "equipment_id": 0,
+        "equipment_type": 0,
+        "unit_code": 0,
+        "equipment_age_years": 0,
+        "maintenance_date": 0,
+        "maintenance_type": 0,
+        "fault_code": 48,
+        "fault_category": 48,
+        "severity": 0,
+        "downtime_hours": 0,
+        "repair_duration_hours": 0,
+        "parts_replaced_count": 0,
+        "maintenance_cost": 0,
+        "maintenance_success": 0,
+        "cumulative_operating_hours": 0,
+        "days_since_last_maintenance": 0
+      },
+      "literal_na_by_column": {
+        "equipment_id": 0,
+        "equipment_type": 0,
+        "unit_code": 0,
+        "equipment_age_years": 0,
+        "maintenance_date": 0,
+        "maintenance_type": 0,
+        "fault_code": 0,
+        "fault_category": 0,
+        "severity": 0,
+        "downtime_hours": 0,
+        "repair_duration_hours": 0,
+        "parts_replaced_count": 0,
+        "maintenance_cost": 0,
+        "maintenance_success": 0,
+        "cumulative_operating_hours": 0,
+        "days_since_last_maintenance": 0
+      }
+    },
+    "test_2025_equipment_month_duplicate_groups": 202,
+    "test_2025_equipment_month_duplicate_rows": 285,
+    "month_latest_records": 77,
+    "month_additional_maintenance_records": 25,
+    "note": "장비 ID 반복과 같은 장비의 다른 날 정비는 정상 시계열이다. 완전 중복·장비+날짜 중복과 구분한다. 중복 최신화는 이번 달 장비 선정에 적용하며 원본 행을 삭제하지 않는다."
+  },
+  "preprocessing": {
+    "rules": [
+      {
+        "feature": "downtime_hours",
+        "label": "가동중단 시간",
+        "criterion": "값이 999",
+        "action": "NaN으로 변환하고 행 보존",
+        "reason": "실습 AGENTS.md가 지정한 미입력 코드. 0시간으로 바꾸면 정상 가동으로 오해할 수 있음",
+        "evidence_count": 4,
+        "evidence_unit": "정비 기록"
+      },
+      {
+        "feature": "maintenance_cost",
+        "label": "정비 비용",
+        "criterion": "10000 초과",
+        "action": "100으로 나눔",
+        "reason": "실습 데이터의 자릿수 입력 오류라는 제공 규칙. 통계적 이상치 탐지로 100배 오류를 증명한 것은 아님",
+        "evidence_count": 5,
+        "evidence_unit": "정비 기록"
+      },
+      {
+        "feature": "fault_code / fault_category",
+        "label": "고장 코드·유형",
+        "criterion": "원본 CSV의 빈칸",
+        "action": "N/A라는 고장 없음 범주로 표시",
+        "reason": "예방정비에 실제 고장이 없다는 구조적 의미를 보존. 최빈값 고장 유형을 만들어 넣지 않음. 제공 원본의 N/A 문자열은 0건이며 전처리에서 범주를 생성함",
+        "evidence_count": 2231,
+        "evidence_unit": "정비 기록"
+      },
+      {
+        "feature": "days_since_last_maintenance",
+        "label": "직전 정비 뒤 경과일",
+        "criterion": "결측",
+        "action": "NaN 유지 + is_first_maintenance=1",
+        "reason": "첫 정비에는 직전 기록이 없음. 임의의 0일이나 평균으로 바꾸면 의미가 달라짐",
+        "evidence_count": 200,
+        "evidence_unit": "정비 기록"
+      },
+      {
+        "feature": "days_since_last_failure / hours_since_last_pm",
+        "label": "과거 고장·예방정비 이력",
+        "criterion": "해당 종류의 과거 기록 없음",
+        "action": "NaN 유지",
+        "reason": "관측된 이력이 없음을 0일·0시간과 구분. LightGBM이 학습 중 결측 분기를 결정함",
+        "evidence_count": 622,
+        "evidence_unit": "정비 기록(두 이력 중 하나 이상 미관측)"
+      }
+    ],
+    "rows_before": 3697,
+    "rows_after": 3697,
+    "time_feature_missing_history": {
+      "fail_count_90d": 0,
+      "days_since_last_failure": 553,
+      "hours_since_last_pm": 69
+    },
+    "time_feature_missing_month_latest": {
+      "fail_count_90d": 0,
+      "days_since_last_failure": 1,
+      "hours_since_last_pm": 0
+    },
+    "fault_missing_outside_preventive": 0,
+    "first_record_missing_days": 200,
+    "maximum_cost_before": 62000.0,
+    "maximum_cost_after": 1745.0,
+    "cost_typo_examples": [
+      {
+        "equipment_id": "EQ-0013",
+        "date": "2025-06-15",
+        "before": 62000.0,
+        "after": 620.0
+      },
+      {
+        "equipment_id": "EQ-0043",
+        "date": "2024-08-03",
+        "before": 22300.0,
+        "after": 223.0
+      },
+      {
+        "equipment_id": "EQ-0077",
+        "date": "2023-03-22",
+        "before": 36400.0,
+        "after": 364.0
+      },
+      {
+        "equipment_id": "EQ-0085",
+        "date": "2025-04-30",
+        "before": 25200.0,
+        "after": 252.0
+      },
+      {
+        "equipment_id": "EQ-0102",
+        "date": "2025-12-02",
+        "before": 28400.0,
+        "after": 284.0
+      }
+    ],
+    "fault_code_distinct_excluding_na": 50,
+    "fault_category_distinct_excluding_na": 5,
+    "excluded_features": [
+      {
+        "feature": "availability_rate",
+        "reason": "그 달 전체 가동률로 정비 직후에는 확정되지 않는다. 제공된 2026-01 입력에도 없어 미래 정보 누수를 유발한다.",
+        "status": "입력 피처 제외. 평가 행이나 정답은 삭제하지 않음"
+      },
+      {
+        "feature": "fault_code",
+        "reason": "세부 고장 코드 대신 상위 의미 범주 fault_category를 사용한다. 희소 범주를 줄이려는 설계 판단이며 코드 자체가 누수인 것은 아니다.",
+        "status": "입력 피처 제외; 제거 효과의 별도 ablation은 미실시"
+      },
+      {
+        "feature": "equipment_id",
+        "reason": "장비 식별자 암기를 줄이고 이력·상태로 예측하기 위한 설계다. 시간 피처 계산과 장비별 최신 기록 선택에는 계속 사용한다.",
+        "status": "입력 피처 제외; 그룹핑과 출력에 사용"
+      },
+      {
+        "feature": "unit_code",
+        "reason": "부대별 표본·기록 관행에 대한 지름길 학습을 줄이고 장비 상태 중심으로 설명하기 위한 설계다. 인과적 무관함이 검증됐다는 뜻은 아니다.",
+        "status": "입력 피처 제외; 부대별 요약과 출력에 사용"
+      }
+    ],
+    "numeric_missing_policy": "LightGBM 및 HistGradientBoosting은 숫자 결측을 직접 처리. 비교용 Logistic/RF만 학습 구간에서 적합한 중앙값+결측 지표 사용."
+  },
+  "threshold_analysis": {
+    "population": "2024-07-01 ~ 2024-12-31 검증 정비 기록",
+    "records": 592,
+    "positive_records": 128,
+    "negative_records": 464,
+    "rule": "FN × 누락 비용 + (TP+FP) × 재점검 비용을 최소화. 동률이면 낮은 임계값.",
+    "cost_assumption": "300만원/60만원과 민감도 시나리오 600만원은 교육용 가정이며 실제 정비 비용 조사로 산정하지 않음.",
+    "grid": {
+      "min": 0.05,
+      "max": 0.94,
+      "step": 0.01
+    },
+    "scenarios": [
+      {
+        "cost_miss_manwon": 300,
+        "cost_check_manwon": 60,
+        "threshold": 0.16,
+        "tp": 104,
+        "fp": 150,
+        "fn": 24,
+        "tn": 314,
+        "precision": 0.4094488188976378,
+        "recall": 0.8125,
+        "specificity": 0.6767241379310345,
+        "recheck_records": 254,
+        "total_cost_manwon": 22440
+      },
+      {
+        "cost_miss_manwon": 600,
+        "cost_check_manwon": 60,
+        "threshold": 0.13,
+        "tp": 112,
+        "fp": 200,
+        "fn": 16,
+        "tn": 264,
+        "precision": 0.358974358974359,
+        "recall": 0.875,
+        "specificity": 0.5689655172413793,
+        "recheck_records": 312,
+        "total_cost_manwon": 28320
+      }
+    ],
+    "cost_curve": [
+      {
+        "threshold": 0.05,
+        "recheck_records": 575,
+        "missed_failures": 0,
+        "cost_300": 34500,
+        "cost_600": 34500
+      },
+      {
+        "threshold": 0.06,
+        "recheck_records": 536,
+        "missed_failures": 3,
+        "cost_300": 33060,
+        "cost_600": 33960
+      },
+      {
+        "threshold": 0.07,
+        "recheck_records": 499,
+        "missed_failures": 4,
+        "cost_300": 31140,
+        "cost_600": 32340
+      },
+      {
+        "threshold": 0.08,
+        "recheck_records": 459,
+        "missed_failures": 6,
+        "cost_300": 29340,
+        "cost_600": 31140
+      },
+      {
+        "threshold": 0.09,
+        "recheck_records": 427,
+        "missed_failures": 8,
+        "cost_300": 28020,
+        "cost_600": 30420
+      },
+      {
+        "threshold": 0.1,
+        "recheck_records": 408,
+        "missed_failures": 10,
+        "cost_300": 27480,
+        "cost_600": 30480
+      },
+      {
+        "threshold": 0.11,
+        "recheck_records": 373,
+        "missed_failures": 14,
+        "cost_300": 26580,
+        "cost_600": 30780
+      },
+      {
+        "threshold": 0.12,
+        "recheck_records": 338,
+        "missed_failures": 16,
+        "cost_300": 25080,
+        "cost_600": 29880
+      },
+      {
+        "threshold": 0.13,
+        "recheck_records": 312,
+        "missed_failures": 16,
+        "cost_300": 23520,
+        "cost_600": 28320
+      },
+      {
+        "threshold": 0.14,
+        "recheck_records": 290,
+        "missed_failures": 20,
+        "cost_300": 23400,
+        "cost_600": 29400
+      },
+      {
+        "threshold": 0.15,
+        "recheck_records": 268,
+        "missed_failures": 23,
+        "cost_300": 22980,
+        "cost_600": 29880
+      },
+      {
+        "threshold": 0.16,
+        "recheck_records": 254,
+        "missed_failures": 24,
+        "cost_300": 22440,
+        "cost_600": 29640
+      },
+      {
+        "threshold": 0.17,
+        "recheck_records": 241,
+        "missed_failures": 30,
+        "cost_300": 23460,
+        "cost_600": 32460
+      },
+      {
+        "threshold": 0.18,
+        "recheck_records": 232,
+        "missed_failures": 33,
+        "cost_300": 23820,
+        "cost_600": 33720
+      },
+      {
+        "threshold": 0.19,
+        "recheck_records": 221,
+        "missed_failures": 37,
+        "cost_300": 24360,
+        "cost_600": 35460
+      },
+      {
+        "threshold": 0.2,
+        "recheck_records": 208,
+        "missed_failures": 40,
+        "cost_300": 24480,
+        "cost_600": 36480
+      },
+      {
+        "threshold": 0.21,
+        "recheck_records": 203,
+        "missed_failures": 43,
+        "cost_300": 25080,
+        "cost_600": 37980
+      },
+      {
+        "threshold": 0.22,
+        "recheck_records": 191,
+        "missed_failures": 46,
+        "cost_300": 25260,
+        "cost_600": 39060
+      },
+      {
+        "threshold": 0.23,
+        "recheck_records": 187,
+        "missed_failures": 48,
+        "cost_300": 25620,
+        "cost_600": 40020
+      },
+      {
+        "threshold": 0.24,
+        "recheck_records": 182,
+        "missed_failures": 50,
+        "cost_300": 25920,
+        "cost_600": 40920
+      },
+      {
+        "threshold": 0.25,
+        "recheck_records": 174,
+        "missed_failures": 50,
+        "cost_300": 25440,
+        "cost_600": 40440
+      },
+      {
+        "threshold": 0.26,
+        "recheck_records": 168,
+        "missed_failures": 50,
+        "cost_300": 25080,
+        "cost_600": 40080
+      },
+      {
+        "threshold": 0.27,
+        "recheck_records": 162,
+        "missed_failures": 51,
+        "cost_300": 25020,
+        "cost_600": 40320
+      },
+      {
+        "threshold": 0.28,
+        "recheck_records": 155,
+        "missed_failures": 51,
+        "cost_300": 24600,
+        "cost_600": 39900
+      },
+      {
+        "threshold": 0.29,
+        "recheck_records": 147,
+        "missed_failures": 53,
+        "cost_300": 24720,
+        "cost_600": 40620
+      },
+      {
+        "threshold": 0.3,
+        "recheck_records": 145,
+        "missed_failures": 54,
+        "cost_300": 24900,
+        "cost_600": 41100
+      },
+      {
+        "threshold": 0.31,
+        "recheck_records": 138,
+        "missed_failures": 56,
+        "cost_300": 25080,
+        "cost_600": 41880
+      },
+      {
+        "threshold": 0.32,
+        "recheck_records": 133,
+        "missed_failures": 57,
+        "cost_300": 25080,
+        "cost_600": 42180
+      },
+      {
+        "threshold": 0.33,
+        "recheck_records": 131,
+        "missed_failures": 57,
+        "cost_300": 24960,
+        "cost_600": 42060
+      },
+      {
+        "threshold": 0.34,
+        "recheck_records": 122,
+        "missed_failures": 60,
+        "cost_300": 25320,
+        "cost_600": 43320
+      },
+      {
+        "threshold": 0.35,
+        "recheck_records": 118,
+        "missed_failures": 61,
+        "cost_300": 25380,
+        "cost_600": 43680
+      },
+      {
+        "threshold": 0.36,
+        "recheck_records": 114,
+        "missed_failures": 62,
+        "cost_300": 25440,
+        "cost_600": 44040
+      },
+      {
+        "threshold": 0.37,
+        "recheck_records": 110,
+        "missed_failures": 64,
+        "cost_300": 25800,
+        "cost_600": 45000
+      },
+      {
+        "threshold": 0.38,
+        "recheck_records": 107,
+        "missed_failures": 65,
+        "cost_300": 25920,
+        "cost_600": 45420
+      },
+      {
+        "threshold": 0.39,
+        "recheck_records": 104,
+        "missed_failures": 67,
+        "cost_300": 26340,
+        "cost_600": 46440
+      },
+      {
+        "threshold": 0.4,
+        "recheck_records": 101,
+        "missed_failures": 69,
+        "cost_300": 26760,
+        "cost_600": 47460
+      },
+      {
+        "threshold": 0.41,
+        "recheck_records": 96,
+        "missed_failures": 72,
+        "cost_300": 27360,
+        "cost_600": 48960
+      },
+      {
+        "threshold": 0.42,
+        "recheck_records": 95,
+        "missed_failures": 72,
+        "cost_300": 27300,
+        "cost_600": 48900
+      },
+      {
+        "threshold": 0.43,
+        "recheck_records": 93,
+        "missed_failures": 72,
+        "cost_300": 27180,
+        "cost_600": 48780
+      },
+      {
+        "threshold": 0.44,
+        "recheck_records": 89,
+        "missed_failures": 74,
+        "cost_300": 27540,
+        "cost_600": 49740
+      },
+      {
+        "threshold": 0.45,
+        "recheck_records": 84,
+        "missed_failures": 75,
+        "cost_300": 27540,
+        "cost_600": 50040
+      },
+      {
+        "threshold": 0.46,
+        "recheck_records": 81,
+        "missed_failures": 76,
+        "cost_300": 27660,
+        "cost_600": 50460
+      },
+      {
+        "threshold": 0.47,
+        "recheck_records": 77,
+        "missed_failures": 78,
+        "cost_300": 28020,
+        "cost_600": 51420
+      },
+      {
+        "threshold": 0.48,
+        "recheck_records": 72,
+        "missed_failures": 80,
+        "cost_300": 28320,
+        "cost_600": 52320
+      },
+      {
+        "threshold": 0.49,
+        "recheck_records": 71,
+        "missed_failures": 81,
+        "cost_300": 28560,
+        "cost_600": 52860
+      },
+      {
+        "threshold": 0.5,
+        "recheck_records": 66,
+        "missed_failures": 85,
+        "cost_300": 29460,
+        "cost_600": 54960
+      },
+      {
+        "threshold": 0.51,
+        "recheck_records": 65,
+        "missed_failures": 85,
+        "cost_300": 29400,
+        "cost_600": 54900
+      },
+      {
+        "threshold": 0.52,
+        "recheck_records": 60,
+        "missed_failures": 89,
+        "cost_300": 30300,
+        "cost_600": 57000
+      },
+      {
+        "threshold": 0.53,
+        "recheck_records": 58,
+        "missed_failures": 90,
+        "cost_300": 30480,
+        "cost_600": 57480
+      },
+      {
+        "threshold": 0.54,
+        "recheck_records": 51,
+        "missed_failures": 95,
+        "cost_300": 31560,
+        "cost_600": 60060
+      },
+      {
+        "threshold": 0.55,
+        "recheck_records": 51,
+        "missed_failures": 95,
+        "cost_300": 31560,
+        "cost_600": 60060
+      },
+      {
+        "threshold": 0.56,
+        "recheck_records": 50,
+        "missed_failures": 95,
+        "cost_300": 31500,
+        "cost_600": 60000
+      },
+      {
+        "threshold": 0.57,
+        "recheck_records": 49,
+        "missed_failures": 95,
+        "cost_300": 31440,
+        "cost_600": 59940
+      },
+      {
+        "threshold": 0.58,
+        "recheck_records": 45,
+        "missed_failures": 95,
+        "cost_300": 31200,
+        "cost_600": 59700
+      },
+      {
+        "threshold": 0.59,
+        "recheck_records": 44,
+        "missed_failures": 96,
+        "cost_300": 31440,
+        "cost_600": 60240
+      },
+      {
+        "threshold": 0.6,
+        "recheck_records": 41,
+        "missed_failures": 97,
+        "cost_300": 31560,
+        "cost_600": 60660
+      },
+      {
+        "threshold": 0.61,
+        "recheck_records": 38,
+        "missed_failures": 100,
+        "cost_300": 32280,
+        "cost_600": 62280
+      },
+      {
+        "threshold": 0.62,
+        "recheck_records": 37,
+        "missed_failures": 100,
+        "cost_300": 32220,
+        "cost_600": 62220
+      },
+      {
+        "threshold": 0.63,
+        "recheck_records": 37,
+        "missed_failures": 100,
+        "cost_300": 32220,
+        "cost_600": 62220
+      },
+      {
+        "threshold": 0.64,
+        "recheck_records": 32,
+        "missed_failures": 104,
+        "cost_300": 33120,
+        "cost_600": 64320
+      },
+      {
+        "threshold": 0.65,
+        "recheck_records": 31,
+        "missed_failures": 105,
+        "cost_300": 33360,
+        "cost_600": 64860
+      },
+      {
+        "threshold": 0.66,
+        "recheck_records": 27,
+        "missed_failures": 109,
+        "cost_300": 34320,
+        "cost_600": 67020
+      },
+      {
+        "threshold": 0.67,
+        "recheck_records": 24,
+        "missed_failures": 110,
+        "cost_300": 34440,
+        "cost_600": 67440
+      },
+      {
+        "threshold": 0.68,
+        "recheck_records": 24,
+        "missed_failures": 110,
+        "cost_300": 34440,
+        "cost_600": 67440
+      },
+      {
+        "threshold": 0.69,
+        "recheck_records": 23,
+        "missed_failures": 110,
+        "cost_300": 34380,
+        "cost_600": 67380
+      },
+      {
+        "threshold": 0.7,
+        "recheck_records": 22,
+        "missed_failures": 111,
+        "cost_300": 34620,
+        "cost_600": 67920
+      },
+      {
+        "threshold": 0.71,
+        "recheck_records": 18,
+        "missed_failures": 114,
+        "cost_300": 35280,
+        "cost_600": 69480
+      },
+      {
+        "threshold": 0.72,
+        "recheck_records": 17,
+        "missed_failures": 115,
+        "cost_300": 35520,
+        "cost_600": 70020
+      },
+      {
+        "threshold": 0.73,
+        "recheck_records": 13,
+        "missed_failures": 119,
+        "cost_300": 36480,
+        "cost_600": 72180
+      },
+      {
+        "threshold": 0.74,
+        "recheck_records": 12,
+        "missed_failures": 120,
+        "cost_300": 36720,
+        "cost_600": 72720
+      },
+      {
+        "threshold": 0.75,
+        "recheck_records": 11,
+        "missed_failures": 120,
+        "cost_300": 36660,
+        "cost_600": 72660
+      },
+      {
+        "threshold": 0.76,
+        "recheck_records": 8,
+        "missed_failures": 122,
+        "cost_300": 37080,
+        "cost_600": 73680
+      },
+      {
+        "threshold": 0.77,
+        "recheck_records": 8,
+        "missed_failures": 122,
+        "cost_300": 37080,
+        "cost_600": 73680
+      },
+      {
+        "threshold": 0.78,
+        "recheck_records": 7,
+        "missed_failures": 123,
+        "cost_300": 37320,
+        "cost_600": 74220
+      },
+      {
+        "threshold": 0.79,
+        "recheck_records": 6,
+        "missed_failures": 124,
+        "cost_300": 37560,
+        "cost_600": 74760
+      },
+      {
+        "threshold": 0.8,
+        "recheck_records": 5,
+        "missed_failures": 124,
+        "cost_300": 37500,
+        "cost_600": 74700
+      },
+      {
+        "threshold": 0.81,
+        "recheck_records": 4,
+        "missed_failures": 125,
+        "cost_300": 37740,
+        "cost_600": 75240
+      },
+      {
+        "threshold": 0.82,
+        "recheck_records": 3,
+        "missed_failures": 126,
+        "cost_300": 37980,
+        "cost_600": 75780
+      },
+      {
+        "threshold": 0.83,
+        "recheck_records": 3,
+        "missed_failures": 126,
+        "cost_300": 37980,
+        "cost_600": 75780
+      },
+      {
+        "threshold": 0.84,
+        "recheck_records": 2,
+        "missed_failures": 127,
+        "cost_300": 38220,
+        "cost_600": 76320
+      },
+      {
+        "threshold": 0.85,
+        "recheck_records": 2,
+        "missed_failures": 127,
+        "cost_300": 38220,
+        "cost_600": 76320
+      },
+      {
+        "threshold": 0.86,
+        "recheck_records": 2,
+        "missed_failures": 127,
+        "cost_300": 38220,
+        "cost_600": 76320
+      },
+      {
+        "threshold": 0.87,
+        "recheck_records": 1,
+        "missed_failures": 128,
+        "cost_300": 38460,
+        "cost_600": 76860
+      },
+      {
+        "threshold": 0.88,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      },
+      {
+        "threshold": 0.89,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      },
+      {
+        "threshold": 0.9,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      },
+      {
+        "threshold": 0.91,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      },
+      {
+        "threshold": 0.92,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      },
+      {
+        "threshold": 0.93,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      },
+      {
+        "threshold": 0.94,
+        "recheck_records": 0,
+        "missed_failures": 128,
+        "cost_300": 38400,
+        "cost_600": 76800
+      }
+    ],
+    "capacity_note": "임계값 비용 계산은 기준 이상 정비 기록 전부에 대한 검증 기간 계산이다. 월 20대의 정원 제약을 포함한 최적화가 아님."
+  },
+  "model_comparison": {
+    "metric_name": "average_precision",
+    "metric_definition": "PR-AUC라고 표시한 값은 sklearn average_precision_score의 AP이다. 사다리꼴 적분 PR-AUC와 수치가 다를 수 있음.",
+    "train_rows": 1781,
+    "validation_rows": 592,
+    "test_rows": 1324,
+    "evaluation_refit_rows": 2373,
+    "split": {
+      "threshold_train": "~2024-06-30",
+      "validation": "2024-07-01~2024-12-31",
+      "evaluation_refit": "~2024-12-31",
+      "test": "2025-01-01~2025-12-31"
+    },
+    "selection_policy": "추가 모델 비교의 사전 1차 지표는 검증 AP. 시험은 동일 기간 성능의 참고 비교. 기존 배포용 LightGBM을 교체하거나 시험 지표로 튜닝하지 않음.",
+    "validation_ap_leader": "LogisticRegression",
+    "rows": [
+      {
+        "model": "LightGBM",
+        "metric_name": "average_precision",
+        "validation_ap": 0.5438365963761087,
+        "validation_roc_auc": 0.7973296066810345,
+        "threshold": 0.16,
+        "test_ap": 0.6596219747095073,
+        "test_roc_auc": 0.7891985555361407,
+        "test_brier": 0.14527311349702737,
+        "top20_hits": 165,
+        "top20_picked": 240,
+        "precision_at_monthly_top20": 0.6875,
+        "test_precision": 0.4175334323922734,
+        "test_recall": 0.7937853107344632,
+        "test_specificity": 0.5958762886597938,
+        "test_tp": 281,
+        "test_fp": 392,
+        "test_fn": 73,
+        "test_tn": 578,
+        "fit_and_predict_seconds": 0.2203
+      },
+      {
+        "model": "LogisticRegression",
+        "metric_name": "average_precision",
+        "validation_ap": 0.5544698778132331,
+        "validation_roc_auc": 0.8112035290948276,
+        "threshold": 0.17,
+        "test_ap": 0.6743980039187643,
+        "test_roc_auc": 0.8009522977459375,
+        "test_brier": 0.13959262248349769,
+        "top20_hits": 166,
+        "top20_picked": 240,
+        "precision_at_monthly_top20": 0.6916666666666667,
+        "test_precision": 0.414985590778098,
+        "test_recall": 0.8135593220338984,
+        "test_specificity": 0.5814432989690722,
+        "test_tp": 288,
+        "test_fp": 406,
+        "test_fn": 66,
+        "test_tn": 564,
+        "fit_and_predict_seconds": 0.0414
+      },
+      {
+        "model": "RandomForest",
+        "metric_name": "average_precision",
+        "validation_ap": 0.5250496246464533,
+        "validation_roc_auc": 0.7797514816810345,
+        "threshold": 0.15,
+        "test_ap": 0.6412146354912793,
+        "test_roc_auc": 0.7845768536315452,
+        "test_brier": 0.14869157435381003,
+        "top20_hits": 160,
+        "top20_picked": 240,
+        "precision_at_monthly_top20": 0.6666666666666666,
+        "test_precision": 0.3733170134638923,
+        "test_recall": 0.8615819209039548,
+        "test_specificity": 0.47216494845360824,
+        "test_tp": 305,
+        "test_fp": 512,
+        "test_fn": 49,
+        "test_tn": 458,
+        "fit_and_predict_seconds": 0.7068
+      },
+      {
+        "model": "HistGradientBoosting",
+        "metric_name": "average_precision",
+        "validation_ap": 0.5507239861093458,
+        "validation_roc_auc": 0.7967150457974137,
+        "threshold": 0.16,
+        "test_ap": 0.6579790029606986,
+        "test_roc_auc": 0.7890092608771624,
+        "test_brier": 0.14527740754928473,
+        "top20_hits": 166,
+        "top20_picked": 240,
+        "precision_at_monthly_top20": 0.6916666666666667,
+        "test_precision": 0.4115898959881129,
+        "test_recall": 0.7824858757062146,
+        "test_specificity": 0.5917525773195876,
+        "test_tp": 277,
+        "test_fp": 396,
+        "test_fn": 77,
+        "test_tn": 574,
+        "fit_and_predict_seconds": 0.2714
+      }
+    ],
+    "settings": {
+      "LightGBM": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 0.8,
+        "importance_type": "split",
+        "learning_rate": 0.03,
+        "max_depth": -1,
+        "min_child_samples": 60,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": null,
+        "num_leaves": 4,
+        "objective": null,
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 5.0,
+        "subsample": 0.8,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 1,
+        "verbose": -1
+      },
+      "LogisticRegression": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "RandomForest": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "HistGradientBoosting": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 5.0,
+        "learning_rate": 0.03,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 4,
+        "min_samples_leaf": 60,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "preprocessing": {
+      "LightGBM": "범주형 원-핫, 수치 결측 그대로",
+      "LogisticRegression": "범주형 원-핫; 수치 학습 중앙값 대체+결측 지표+표준화",
+      "RandomForest": "범주형 원-핫; 수치 학습 중앙값 대체+결측 지표",
+      "HistGradientBoosting": "범주형 원-핫; 수치 결측 그대로"
+    },
+    "baseline": {
+      "test_positive_rate": 0.2673716012084592,
+      "roc_auc_random": 0.5,
+      "oldest_top20_hits": 116,
+      "random_top20_expected_hits": 63.8,
+      "constant_training_prevalence_brier": 0.1985477193368669
+    },
+    "fairness_note": "동일 원본·전처리 의미·FEATURES·시간 분할·seed42·비용 규칙. 알고리즘별 필수 결측 처리와 스케일링만 다름. 하이퍼파라미터 탐색 없음. 한 설정의 비교이므로 알고리즘의 보편적 우열을 입증하지 않음.",
+    "speed_note": "fit_and_predict_seconds는 현재 환경에서 두 번 학습과 예측을 한 번 측정한 시간. 반복 벤치마크나 대규모 학습 속도 비교가 아님."
+  },
+  "feature_explanation": {
+    "evaluation_population": "2024년 말까지 학습한 LightGBM의 2025년 시험 1324건",
+    "global_importance": [
+      {
+        "feature": "fail_count_90d",
+        "label": "최근 90일 고장 수",
+        "mean_abs_shap": 0.6016432466919686,
+        "mean_signed_shap": 0.13113008613610613,
+        "split_count": 103,
+        "gain": 4789.391222476959
+      },
+      {
+        "feature": "equipment_age_years",
+        "label": "경과연수",
+        "mean_abs_shap": 0.25830336117506636,
+        "mean_signed_shap": 0.07313436105426947,
+        "split_count": 121,
+        "gain": 1121.7205464839935
+      },
+      {
+        "feature": "days_since_last_failure",
+        "label": "직전 고장 뒤 경과일",
+        "mean_abs_shap": 0.2398157520933487,
+        "mean_signed_shap": 0.03390178178896003,
+        "split_count": 54,
+        "gain": 1042.288566350937
+      },
+      {
+        "feature": "days_since_last_maintenance",
+        "label": "직전 정비 뒤 경과일",
+        "mean_abs_shap": 0.12559696676443824,
+        "mean_signed_shap": 0.020914301501442658,
+        "split_count": 98,
+        "gain": 564.7804309129715
+      },
+      {
+        "feature": "hours_since_last_pm",
+        "label": "예방정비 뒤 가동시간",
+        "mean_abs_shap": 0.11568702321190986,
+        "mean_signed_shap": 0.003973222278273209,
+        "split_count": 101,
+        "gain": 591.8348828554153
+      },
+      {
+        "feature": "maintenance_success",
+        "label": "정비 성공 여부",
+        "mean_abs_shap": 0.11008649752760494,
+        "mean_signed_shap": 0.004640077957647252,
+        "split_count": 50,
+        "gain": 356.45890259742737
+      },
+      {
+        "feature": "cumulative_operating_hours",
+        "label": "누적 가동시간",
+        "mean_abs_shap": 0.09004254594168806,
+        "mean_signed_shap": 0.014899853641691257,
+        "split_count": 101,
+        "gain": 511.4039001464844
+      },
+      {
+        "feature": "downtime_hours",
+        "label": "가동중단 시간",
+        "mean_abs_shap": 0.08043955435279747,
+        "mean_signed_shap": 0.0019340429390870735,
+        "split_count": 99,
+        "gain": 511.6987978219986
+      },
+      {
+        "feature": "repair_duration_hours",
+        "label": "수리 시간",
+        "mean_abs_shap": 0.07565248486547761,
+        "mean_signed_shap": -0.008132684814399146,
+        "split_count": 62,
+        "gain": 272.63224828243256
+      },
+      {
+        "feature": "severity",
+        "label": "고장 심각도",
+        "mean_abs_shap": 0.06401257976249525,
+        "mean_signed_shap": 0.013044086357630498,
+        "split_count": 15,
+        "gain": 209.627614736557
+      },
+      {
+        "feature": "maintenance_cost",
+        "label": "정비 비용",
+        "mean_abs_shap": 0.03345671675741773,
+        "mean_signed_shap": -0.0037946043531350455,
+        "split_count": 50,
+        "gain": 194.0765197277069
+      },
+      {
+        "feature": "equipment_type",
+        "label": "장비 유형",
+        "mean_abs_shap": 0.031399127362722566,
+        "mean_signed_shap": -0.0004930739225554327,
+        "split_count": 26,
+        "gain": 111.33309006690979
+      },
+      {
+        "feature": "fault_category",
+        "label": "고장 유형",
+        "mean_abs_shap": 0.013932616572423014,
+        "mean_signed_shap": 0.0003065001762328286,
+        "split_count": 14,
+        "gain": 52.83375024795532
+      },
+      {
+        "feature": "parts_replaced_count",
+        "label": "교체 부품 수",
+        "mean_abs_shap": 0.006485149718344176,
+        "mean_signed_shap": -0.0009068961985299149,
+        "split_count": 5,
+        "gain": 15.213520526885986
+      },
+      {
+        "feature": "maintenance_type",
+        "label": "정비 구분",
+        "mean_abs_shap": 0.000998374751546812,
+        "mean_signed_shap": -0.000264839163824548,
+        "split_count": 1,
+        "gain": 2.9513700008392334
+      },
+      {
+        "feature": "is_first_maintenance",
+        "label": "첫 정비 여부",
+        "mean_abs_shap": 0.0,
+        "mean_signed_shap": 0.0,
+        "split_count": 0,
+        "gain": 0.0
+      }
+    ],
+    "method": "원-핫 피처의 SHAP 값을 원래 16개 피처로 합친 후 각 피처의 평균 절대 기여도로 정렬.",
+    "unit": "log-odds; 확률 % 또는 확률 %p가 아님",
+    "weight_method": "수작업 고정 가중치 없음. binary log-loss를 줄이는 트리 분기와 말단 점수를 학습하며 learning_rate=0.03으로 순차 보정. SHAP는 학습 뒤 예측을 설명하는 기여도이지 학습 가중치 자체가 아님.",
+    "split_gain_note": "split_count는 분기 사용 횟수, gain은 학습 손실 감소량 합이다. SHAP 평균 절대 기여도와 다른 지표이며 인과적 중요도나 통계적 유의성을 뜻하지 않음.",
+    "model_structure": {
+      "boosting_type": "gbdt",
+      "objective": "binary",
+      "one_hot_categories": true,
+      "goss_enabled": false,
+      "n_estimators": 300,
+      "learning_rate": 0.03,
+      "num_leaves": 4,
+      "min_child_samples": 60,
+      "reg_lambda": 5.0,
+      "seed": 42
+    },
+    "probability_calibrated": false,
+    "calibration_curve": [
+      {
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "records": 390,
+        "mean_probability": 0.06763848643357556,
+        "observed_failure_fraction": 0.07948717948717948
+      },
+      {
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "records": 351,
+        "mean_probability": 0.13815252671098555,
+        "observed_failure_fraction": 0.18803418803418803
+      },
+      {
+        "bin_lower": 0.2,
+        "bin_upper": 0.30000000000000004,
+        "records": 142,
+        "mean_probability": 0.2425152023937698,
+        "observed_failure_fraction": 0.15492957746478872
+      },
+      {
+        "bin_lower": 0.30000000000000004,
+        "bin_upper": 0.4,
+        "records": 115,
+        "mean_probability": 0.3437997951615516,
+        "observed_failure_fraction": 0.3130434782608696
+      },
+      {
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "records": 82,
+        "mean_probability": 0.4454915623086984,
+        "observed_failure_fraction": 0.32926829268292684
+      },
+      {
+        "bin_lower": 0.5,
+        "bin_upper": 0.6000000000000001,
+        "records": 72,
+        "mean_probability": 0.5520550071590725,
+        "observed_failure_fraction": 0.4444444444444444
+      },
+      {
+        "bin_lower": 0.6000000000000001,
+        "bin_upper": 0.7000000000000001,
+        "records": 76,
+        "mean_probability": 0.6509001291259632,
+        "observed_failure_fraction": 0.7631578947368421
+      },
+      {
+        "bin_lower": 0.7000000000000001,
+        "bin_upper": 0.8,
+        "records": 65,
+        "mean_probability": 0.7391714473667871,
+        "observed_failure_fraction": 0.8
+      },
+      {
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "records": 31,
+        "mean_probability": 0.8328677179272508,
+        "observed_failure_fraction": 0.967741935483871
+      }
+    ],
+    "brier_note": "Brier 점수는 확률 예측의 제곱 오차로 보정만의 지표가 아니며 판별력과 자료의 불확실성도 반영한다. 보정 상태는 구간별 예측 평균·관측 비율·건수도 함께 살핀다.",
+    "risk_note": "높은 확률은 모델의 위험 순위 참고값이다. 확률 보정을 하지 않았으며 실제 관측 재고장률과 일치한다고 보장하지 않음. 요인은 고장 원인이나 정비 효과의 인과 증거가 아님."
+  },
+  "limitations": [
+    "교육용 가상 데이터의 단일 기간·단일 분할 결과. 실제 부대·다른 장비군으로 일반화 검증하지 않음.",
+    "정비일 분할에 30일 정답 관측 지연 완충 구간이 없어 운영 당시 확보 가능한 정답만 사용한 시점 검증은 아님.",
+    "과거 월 top20은 정비 기록 단위이고, 2026-01 선정은 장비별 최신 기록 단위.",
+    "2026-01 입력에는 정답이 없으므로 이번 달 정확도·재현율을 측정할 수 없음.",
+    "비용 비율·전처리 기준·현재 모델 설정은 교육용 설계이며 실증 조사 또는 최적 하이퍼파라미터 탐색의 결과가 아님.",
+    "배제 피처의 효과는 별도 ablation으로 검증하지 않음. availability_rate는 시점 누수 방지, 다른 식별자·코드는 설계상 배제."
+  ]
+}
